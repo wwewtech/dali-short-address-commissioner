@@ -8,7 +8,7 @@ Systematically discover, resolve address collisions, assign short addresses (0�
 npx skills add wwewtech/dali-short-address-commissioner
 ```
 
-**[Live Showcase & Bus Simulator](https://wwewtech.github.io/dali-short-address-commissioner/)** • **[skills.sh](https://skills.sh/wwewtech/dali-short-address-commissioner)** • **[SKILL.md](SKILL.md)** • **[GitHub](https://github.com/wwewtech/dali-short-address-commissioner)**
+**[Live Showcase & Bus Simulator](https://wwewtech.github.io/dali-short-address-commissioner/)** • **[skills.sh](https://skills.sh/wwewtech/dali-short-address-commissioner)** • **[SKILL.md](skills/dali-short-address-commissioner/SKILL.md)** • **[GitHub](https://github.com/wwewtech/dali-short-address-commissioner)**
 
 ---
 
